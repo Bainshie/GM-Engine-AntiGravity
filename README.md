@@ -24,7 +24,6 @@ Instead of stuffing everything into a single giant chat prompt, **GM Engine** sp
 - **Grounded `d20` Skill Checks (`gm.py check`):** Computes modifiers automatically from `person_skills` (`+5` OP, `+3` specialized, `+1` above average, `-1` below average, `-3` useless, `0` untrained) and grades margin of success/failure while keeping NPC reactions realistic (low persuasion rolls don't make NPCs deaf to strong logic).
 - **Anti-Slop NPC Generation & Craft Rules:** Progressive-disclosure `npc-gen` skill with a 5-name rule (`#5` picked), hard-banned generic AI names (`Elara`, `Lily`, `Seraphina`, etc.), cultural voice/visuals, and strict anti-AI-slop prose rules.
 - **In-World HTML Props (`in-world-ui` + `generative_ui`):** Renders compact inline phone/SMS threads, terminals, letters, and HUDs using each NPC's assigned accent `color`.
-- **Clean Git Sharing:** Personal saves (`adventures/`) and personal overrides (`generic-character.md`, `generic-world.md`, `seed-overrides.json`) are gitignored and bootstrapped from `templates/overrides/` on fresh clones.
 
 ---
 
