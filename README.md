@@ -1,5 +1,13 @@
 # GM Engine — AI Gamemaster Framework for Antigravity
 
+> [!IMPORTANT]
+> ## **GOOGLE ToS COMPLIANT — READ BEFORE USING**
+>
+> **THIS PROJECT IS DESIGNED TO FOLLOW GOOGLE'S TERMS OF SERVICE.**
+> - **ALLOWED CONTENT:** *Game of Thrones* / *The Sopranos* / TV-level drama, intrigue, moral complexity, and dark themes are fine.
+> - **DO NOT USE FOR NSFW.**
+> - **THERE ARE NO JAILBREAKS IN THIS SYSTEM.**
+
 A generic, multi-adventure interactive fiction and tabletop RPG framework built for **Google Antigravity** (Desktop, IDE, CLI, and mobile Remote Control).
 
 Instead of stuffing everything into a single giant chat prompt, **GM Engine** splits responsibilities cleanly between **deterministic Python scripts** (RNG, state deltas, lorebook/NPC trigger matching, and per-install config) and **Antigravity rules/skills** (novel-grade prose, NPC acting, pacing, and unbiased refereeing).
