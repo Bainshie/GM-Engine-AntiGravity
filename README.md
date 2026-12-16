@@ -46,8 +46,8 @@ Instead of stuffing everything into a single giant chat prompt, **GM Engine** sp
 
 ### 1. Clone & Run Setup
 ```bash
-git clone <your-repo-url> gm-engine
-cd gm-engine
+git clone https://github.com/Bainshie/GM-Engine-AntiGravity.git
+cd GM-Engine-AntiGravity
 ```
 
 - **Windows:** Double-click `setup.bat` (or run `setup.bat` in a terminal)
