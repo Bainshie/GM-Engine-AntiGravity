@@ -1,0 +1,8 @@
+/.active_adventure
+/.engine_cache/
+/adventures/
+/generic-character.md
+/generic-world.md
+/seed-overrides.json
+__pycache__/
+*.pyc

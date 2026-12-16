@@ -1,0 +1,22 @@
+{
+  "slug": "",
+  "title": "",
+  "status": "uninitialized",
+  "turn": 0,
+  "clock": {
+    "day": 1,
+    "phase": "Morning"
+  },
+  "location": "",
+  "sceneNpcs": [],
+  "protagonist": {
+    "name": "",
+    "condition": "Healthy",
+    "inventory": [],
+    "resources": {}
+  },
+  "factions": {},
+  "flags": {},
+  "createdAt": "",
+  "updatedAt": ""
+}

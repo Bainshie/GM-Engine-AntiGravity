@@ -1,0 +1,11 @@
+{
+  "gm-state-and-lore": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python ../engine/gm.py hook-pre-invocation",
+        "timeout": 5
+      }
+    ]
+  }
+}
